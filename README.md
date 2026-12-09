@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0747-largest-number-at-least-twice-of-others](https://github.com/deekshayadav03/Leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0860-lemonade-change](https://github.com/deekshayadav03/Leetcode/tree/master/0860-lemonade-change) |
 | [0948-bag-of-tokens](https://github.com/deekshayadav03/Leetcode/tree/master/0948-bag-of-tokens) |
+| [0994-rotting-oranges](https://github.com/deekshayadav03/Leetcode/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/deekshayadav03/Leetcode/tree/master/0997-find-the-town-judge) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/deekshayadav03/Leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/deekshayadav03/Leetcode/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/deekshayadav03/Leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/deekshayadav03/Leetcode/tree/master/0733-flood-fill) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/deekshayadav03/Leetcode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [0994-rotting-oranges](https://github.com/deekshayadav03/Leetcode/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/deekshayadav03/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Design
 |  |
@@ -401,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/deekshayadav03/Leetcode/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/deekshayadav03/Leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/deekshayadav03/Leetcode/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/deekshayadav03/Leetcode/tree/master/0994-rotting-oranges) |
 ## Bucket Sort
 |  |
 | ------- |
