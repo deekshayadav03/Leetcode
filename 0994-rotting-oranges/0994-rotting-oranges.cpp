@@ -21,7 +21,7 @@ public:
        int col= q.front().first.second;
        int t= q.front().second;
        q.pop();
-          ans=max(ans,t);
+          ans=t;
        for (int i=0;i<4;i++){
            int nr= row+drow[i];
            int nc= col+dcol[i];
